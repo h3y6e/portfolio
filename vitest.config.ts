@@ -54,6 +54,7 @@ export default defineConfig({
               'vitest-browser-vue',
               '@vue/test-utils',
               '@vueuse/core',
+              '@vue/devtools-kit',
             ]),
           ],
         },
